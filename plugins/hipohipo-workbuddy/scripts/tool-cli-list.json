@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "observedVia": "cli",
+  "tools": ["brain.list"]
+}
