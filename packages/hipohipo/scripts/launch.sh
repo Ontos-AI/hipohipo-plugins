@@ -282,11 +282,11 @@ preparationStatePath="$cacheDirectory/state/$cacheKey-preparation.json"
 failurePath="$cacheDirectory/state/$cacheKey-script-failure"
 logPath="$configDirectory/logs/bootstrap.jsonl"
 publicationErrorPath="$configDirectory/logs/$cacheKey-publication.stderr"
+. "$scriptDirectory/runtime-preparation.sh"
 downloadTimeoutSeconds=${HIPO_RUNTIME_DOWNLOAD_TIMEOUT_SECONDS:-600}
 downloadMaximumAttempts=${HIPO_RUNTIME_DOWNLOAD_ATTEMPTS:-3}
 case "$downloadTimeoutSeconds:$downloadMaximumAttempts" in *[!0-9:]*|:*|*:) reportFailure configuration_invalid 'Download limits must be integers' ;; esac
 [ "$downloadTimeoutSeconds" -ge 1 ] && [ "$downloadTimeoutSeconds" -le 600 ] && [ "$downloadMaximumAttempts" -ge 1 ] && [ "$downloadMaximumAttempts" -le 3 ] || reportFailure configuration_invalid 'Download limits are out of range'
-. "$scriptDirectory/runtime-preparation.sh"
 export HIPO_RUNTIME_CACHE_DIR="$cacheDirectory" HIPO_RUNTIME_CONFIG_DIR="$configDirectory" HIPO_RUNTIME_MANIFEST="$manifestPath" HIPO_CAPTURE_HOST="$host"
 
 case "$commandName" in
