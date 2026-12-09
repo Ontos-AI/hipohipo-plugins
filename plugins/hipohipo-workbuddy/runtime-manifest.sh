@@ -1,0 +1,57 @@
+# Generated from runtime-manifest.json; do not edit.
+runtimeVersion=1.0.29
+manifestSize=2931
+manifestDigest=7a5e232863753fb9716924f2245a564f442eaf719702b70a056d4dfd474d850f
+runtimeCommand=runtime
+selectArtifact() {
+  case "$1" in
+    macos-arm64)
+      artifactMirrorUrl=https://ai-bid-server.oss-cn-beijing.aliyuncs.com/hipohipo/1.0.29/macos-arm64.gz
+      artifactUrl=https://zwtuvd9pqclibkom.public.blob.vercel-storage.com/hipohipo/1.0.29/macos-arm64.gz
+      compressedDigest=75d60295f15632b892317cdfa443507d69f9bd86b29d96580dba451fb7fa8220
+      compressedSize=10035790
+      executableDigest=660626950cf7dc56f7f06a775c29cc447e1375646a0ccfd15ae45069d2b61ced
+      executableSize=26155970
+      ;;
+    macos-amd64)
+      artifactMirrorUrl=https://ai-bid-server.oss-cn-beijing.aliyuncs.com/hipohipo/1.0.29/macos-amd64.gz
+      artifactUrl=https://zwtuvd9pqclibkom.public.blob.vercel-storage.com/hipohipo/1.0.29/macos-amd64.gz
+      compressedDigest=6b8931425ad6cc3be3b7a9d5849908e42190fac983287dee7e589b7362fa8fce
+      compressedSize=10659465
+      executableDigest=5ab1857eb52b8dc94cfe800910052611c2de32306ea09033f172904fb3c53b14
+      executableSize=28025808
+      ;;
+    linux-amd64)
+      artifactMirrorUrl=https://ai-bid-server.oss-cn-beijing.aliyuncs.com/hipohipo/1.0.29/linux-amd64.gz
+      artifactUrl=https://zwtuvd9pqclibkom.public.blob.vercel-storage.com/hipohipo/1.0.29/linux-amd64.gz
+      compressedDigest=0b4803cf87bd09f96390bc49e886e51083a671d1dd323528187b70fb59da899b
+      compressedSize=10704551
+      executableDigest=a258b3e8350573e2ebd6f641b04d96c4f0d27d8d5df2c848fdcdf5ae0eca01c0
+      executableSize=27963554
+      ;;
+    linux-arm64)
+      artifactMirrorUrl=https://ai-bid-server.oss-cn-beijing.aliyuncs.com/hipohipo/1.0.29/linux-arm64.gz
+      artifactUrl=https://zwtuvd9pqclibkom.public.blob.vercel-storage.com/hipohipo/1.0.29/linux-arm64.gz
+      compressedDigest=a2a521a0a592041613942fd1d78c6c0b6c40b7d8a39e3050a385719a6796bf0c
+      compressedSize=9842209
+      executableDigest=48b194b5a8b1042eb640133a6242c2a10da35eb4756010bfe0bbfc173e5295f0
+      executableSize=25952418
+      ;;
+    windows-amd64)
+      artifactMirrorUrl=https://ai-bid-server.oss-cn-beijing.aliyuncs.com/hipohipo/1.0.29/windows-amd64.gz
+      artifactUrl=https://zwtuvd9pqclibkom.public.blob.vercel-storage.com/hipohipo/1.0.29/windows-amd64.gz
+      compressedDigest=f956afc19cadb690a406a0ec3dbdbdd552614f0e30a7aa5de4c19617b9f8fcbe
+      compressedSize=10615242
+      executableDigest=42eebb5d279eaafcf33b8f5b1162359af3eef644abb312af4c61d935fc28f073
+      executableSize=27905536
+      ;;
+    windows-arm64)
+      artifactMirrorUrl=https://ai-bid-server.oss-cn-beijing.aliyuncs.com/hipohipo/1.0.29/windows-arm64.gz
+      artifactUrl=https://zwtuvd9pqclibkom.public.blob.vercel-storage.com/hipohipo/1.0.29/windows-arm64.gz
+      compressedDigest=825ddca33250484ab04be77b7580e60146e3236679bc99641fc0f00a2aff7647
+      compressedSize=9657007
+      executableDigest=a326e59e7167955a027de13fec1d3608cf15d7d683a02e4df85bed69cc637ab8
+      executableSize=25530368
+      ;;
+  esac
+}
