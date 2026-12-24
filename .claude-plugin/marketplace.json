@@ -1,0 +1,20 @@
+{
+  "name": "hipohipo-plugins",
+  "owner": {
+    "name": "Hipohipo"
+  },
+  "plugins": [
+    {
+      "name": "hipohipo",
+      "source": "./packages/hipohipo",
+      "description": "Search Hipohipo memory and documents, capture conversations, and save documents you choose. Requires Node.js in the host for first use and upgrades. For direct Hipohipo CLI installation without Node.js visit https://hipohipo.ai/install.md.",
+      "version": "1.0.54"
+    },
+    {
+      "name": "hipohipo-web",
+      "version": "0.1.6",
+      "description": "Save selected preferences and final documents to your Hipo Brain.",
+      "source": "./packages/hipohipo-web"
+    }
+  ]
+}

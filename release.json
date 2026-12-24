@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "version": "1.0.54",
+  "sourceCommit": "93e17f789d828ef7fc28f9ccdb6527e2d2a523f3",
+  "sourceRepository": "Ontos-AI/hipo",
+  "platforms": [
+    "macos-arm64",
+    "macos-amd64",
+    "linux-amd64",
+    "linux-arm64",
+    "windows-amd64",
+    "windows-arm64"
+  ]
+}

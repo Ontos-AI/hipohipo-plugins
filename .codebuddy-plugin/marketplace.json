@@ -1,0 +1,14 @@
+{
+  "name": "hipohipo-plugins",
+  "owner": {
+    "name": "Hipohipo"
+  },
+  "plugins": [
+    {
+      "name": "HipoHipo",
+      "source": "./plugins/hipohipo-workbuddy",
+      "description": "Search Hipohipo memory and documents, capture conversations, and save documents you choose. Requires Node.js in the host for first use and upgrades. For direct Hipohipo CLI installation without Node.js visit https://hipohipo.ai/install.md.",
+      "version": "1.0.54"
+    }
+  ]
+}
