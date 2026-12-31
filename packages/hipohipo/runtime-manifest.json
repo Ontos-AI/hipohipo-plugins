@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "runtimeVersion": "1.0.74",
+  "artifacts": {
+    "macos-arm64": {
+      "url": "https://zwtuvd9pqclibkom.public.blob.vercel-storage.com/hipohipo/1.0.74/macos-arm64.gz",
+      "mirrorUrl": "https://ai-bid-server.oss-cn-beijing.aliyuncs.com/hipohipo/1.0.74/macos-arm64.gz",
+      "sha256": "e98e8d4e2a928ea7f29f5aa7067fbd416bc42a16935b611c2e4fd4fcc1fa8fb7",
+      "size": 11942541,
+      "executableSha256": "515e84eae4bf3c6065b9c6ef8a64a47e13dc4e9c67276fff74b3f7fbdc2db7b9",
+      "executableSize": 30131762
+    },
+    "macos-amd64": {
+      "url": "https://zwtuvd9pqclibkom.public.blob.vercel-storage.com/hipohipo/1.0.74/macos-amd64.gz",
+      "mirrorUrl": "https://ai-bid-server.oss-cn-beijing.aliyuncs.com/hipohipo/1.0.74/macos-amd64.gz",
+      "sha256": "58becc521d333db3828a81642a59b0bd4db9fbdca64ac990cdfeefa8c277dd70",
+      "size": 12654040,
+      "executableSha256": "0ca6df7f303b338be195c9ef070f92833e4e8aaa48cc84121518047adedfdb0a",
+      "executableSize": 32470512
+    },
+    "linux-amd64": {
+      "url": "https://zwtuvd9pqclibkom.public.blob.vercel-storage.com/hipohipo/1.0.74/linux-amd64.gz",
+      "mirrorUrl": "https://ai-bid-server.oss-cn-beijing.aliyuncs.com/hipohipo/1.0.74/linux-amd64.gz",
+      "sha256": "5cb92a0b3238269456ad7bb26649ca8f4f95a9f1f9c7dd9aa8bf9b2baff53881",
+      "size": 12667336,
+      "executableSha256": "0a467dbda7a79be7825d04e90c7e9b27fdf2cfe82b937115940569e53ccc9bf8",
+      "executableSize": 32272546
+    },
+    "linux-arm64": {
+      "url": "https://zwtuvd9pqclibkom.public.blob.vercel-storage.com/hipohipo/1.0.74/linux-arm64.gz",
+      "mirrorUrl": "https://ai-bid-server.oss-cn-beijing.aliyuncs.com/hipohipo/1.0.74/linux-arm64.gz",
+      "sha256": "9568002c9704523b203893edb3a8887ab8979d83c94188af6ec46e95a733dff1",
+      "size": 11694795,
+      "executableSha256": "012a70d4665b057971b28f33794e60b3935c91ef02e285ac1794832aa27795fa",
+      "executableSize": 29753506
+    },
+    "windows-amd64": {
+      "url": "https://zwtuvd9pqclibkom.public.blob.vercel-storage.com/hipohipo/1.0.74/windows-amd64.gz",
+      "mirrorUrl": "https://ai-bid-server.oss-cn-beijing.aliyuncs.com/hipohipo/1.0.74/windows-amd64.gz",
+      "sha256": "5cee3e880cc217b0117ccc8c702510511ae604bc39462ad1587fd6a3c4372dc1",
+      "size": 12609558,
+      "executableSha256": "72768bbe7e6ef9f48a2c55eef4601a19aec05d929b9c9005c19fdef6108ad109",
+      "executableSize": 32317440
+    },
+    "windows-arm64": {
+      "url": "https://zwtuvd9pqclibkom.public.blob.vercel-storage.com/hipohipo/1.0.74/windows-arm64.gz",
+      "mirrorUrl": "https://ai-bid-server.oss-cn-beijing.aliyuncs.com/hipohipo/1.0.74/windows-arm64.gz",
+      "sha256": "dfaadb8c350a0f361317575766bf98fcd2286cdae7aeb4a76bae9eb259de58f0",
+      "size": 11528931,
+      "executableSha256": "57273fae45349a59ebd754d9c74172eb175d209a457fce0f9f9f347513b9e019",
+      "executableSize": 29413376
+    }
+  },
+  "runtimeCommand": "runtime"
+}
